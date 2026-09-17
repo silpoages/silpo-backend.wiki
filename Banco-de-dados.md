@@ -129,12 +129,10 @@ Quando a conexão for restabelecida, a aplicação poderá realizar a sincroniza
 A utilização do SQLite permite, portanto, reduzir a dependência de conexão constante com a internet.
 
 ---
+<img width="2053" height="1282" alt="SILPO V2" src="https://github.com/user-attachments/assets/b2a23c32-c5bc-4535-9801-93954b4f05fe" />
 
 
-## Diagrama do Banco Online
-
-
-<img width="2167" height="1402" alt="SILPO V2" src="https://github.com/user-attachments/assets/67824166-96c5-4ad4-95d9-3fb8d922f6af" />
+## Diagrama
 
 ---
 
