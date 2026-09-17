@@ -133,7 +133,8 @@ A utilização do SQLite permite, portanto, reduzir a dependência de conexão c
 
 ## Diagrama do Banco Online
 
-![SILPO_V2](uploads/d56917035480e34a3479ddb8f5126be0/SILPO_V2.png)
+
+<img width="2167" height="1402" alt="SILPO V2" src="https://github.com/user-attachments/assets/67824166-96c5-4ad4-95d9-3fb8d922f6af" />
 
 ---
 
